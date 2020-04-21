@@ -12,7 +12,7 @@ This contains ideas for the starting conditions of simulations.
 |Earth   |5.972\*10\*\*24|(1.496\*10\*\*11,0,0)|(0,0,2.997930184\*10\*\*4)|84816     |(0,255,0,255)    |1.737\*10\*\*6|
 
 ## Simulations
-### <Name>
+### \<Name\>
 #### Stars:
 |**Name**|**Mass (m)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
 |--------|---------------|----------------|------------------|-----------------------|------------------|---------------|
