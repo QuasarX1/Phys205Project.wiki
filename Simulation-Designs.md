@@ -2,6 +2,8 @@ This contains ideas for the starting conditions of simulations.
 
 ## Example
 ### Earth and Sun Only
+Author(s): QuasarX1
+Status: Untested
 #### Stars:
 |**Name**|**Mass (m)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
 |--------|---------------|----------------|------------------|-----------------------|------------------|---------------|
@@ -13,6 +15,8 @@ This contains ideas for the starting conditions of simulations.
 
 ## Simulations
 ### \<Name\>
+Author(s): ?
+Status: Untested
 #### Stars:
 |**Name**|**Mass (m)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
 |--------|---------------|----------------|------------------|-----------------------|------------------|---------------|
