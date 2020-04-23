@@ -5,7 +5,7 @@ This contains ideas for the starting conditions of simulations.
 Author(s): QuasarX1  
 Status: Untested  
 #### Stars:
-|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
+|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Temperature (K)**|**Radius**   |
 |--------|---------------|----------------|------------------|-----------------------|------------------|---------------|
 |Sun     |1.989\*10\*\*30|(0,0,0)         |(0,0,0)           |790517880              |5700              |6.0518\*10\*\*6|
 #### Planets:
