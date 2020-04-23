@@ -5,11 +5,11 @@ This contains ideas for the starting conditions of simulations.
 Author(s): QuasarX1  
 Status: Untested  
 #### Stars:
-|**Name**|**Mass (m)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
+|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Tempriture (K)**|**Radius**     |
 |--------|---------------|----------------|------------------|-----------------------|------------------|---------------|
 |Sun     |1.989\*10\*\*30|(0,0,0)         |(0,0,0)           |790517880              |5700              |6.0518\*10\*\*6|
 #### Planets:
-|**Name**|**Mass (m)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Colour (RGBA)**|**Radius**    |
+|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Colour (RGBA)**|**Radius**    |
 |--------|---------------|----------------|------------------|-----------------------|-----------------|--------------|
 |Earth   |5.972\*10\*\*24|(1.496\*10\*\*11,0,0)|(0,0,2.997930184\*10\*\*4)|84816     |(0,255,0,255)    |1.737\*10\*\*6|
 
@@ -18,11 +18,11 @@ Status: Untested
 Author(s): AlphaChad  
 Status: Untested  
 #### Stars:
-|**Name**|**Mass (kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Temperature (K)**|**Radius**   |
+|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Temperature (K)**|**Radius**   |
 |--------|---------------|----------------|------------------|-----------------------|------------------|--------------|
 |Sun     |1.989\*10\*\*30|(0,0,0)         |(0,0,0)           |790517880              |5700              |6.0518\*10\*\*6|
 #### Planets:
-|**Name**|**Mass (kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Colour (RGBA)**|**Radius**    |
+|**Name**|**Mass (Kg)**   |**Location (m)**|**Velocity (m/s)**|**Rotation Period (s)**|**Colour (RGBA)**|**Radius**    |
 |--------|---------------|----------------|------------------|-----------------------|-----------------|---------------|
 |Mercury |3.301\*10\*\*23|(5.588\*10\*\*10,0,0)|(0,0,4.7362\*10\*\*4)|7603000         |(0,0,100,255)    |2.439\*10\*\*6|
 |Venus   |4.868\*10\*\*24|(1.078\*10\*\*11,0,0)|(0,0,3.502\*10\*\*4)|21000000         |(0,145,0,255)    |6,051\*10\*\*6|
