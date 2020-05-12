@@ -68,7 +68,7 @@ exampleSimulationObject.run()
 
 Simulations can also be created from XML manualy by calling the "create_from_xml" static method of the "Simulation" class. "forceVisable" takes a Boolean allowing 3D real-time rendering even if the XML file sets it as off and "forceTimescale" takes a float indicating the ratio of simulated seconds to either each tick or each real-world second depending on which render mode is used.
 
-More instructions are available [here]().
+More instructions are available [here](https://github.com/QuasarX1/Phys205Project/wiki/API-Documentation).
 
 Logging objects also exist however these are too complex for this simple guide but they are covered in the link above.
 
